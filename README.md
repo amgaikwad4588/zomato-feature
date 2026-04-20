@@ -4,6 +4,23 @@
 
 ---
 
+## Demo Video & Live Deployment
+
+<p align="center">
+  <a href="https://youtube.com/shorts/m-hEek0_ETo">
+    <img src="https://img.shields.io/badge/Watch%20Demo-E23744?style=for-the-badge&logo=youtube&logoColor=white&labelColor=000000" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://zomato-feature.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Deployment-E23744?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" />
+  </a>
+</p>
+
+- **Demo video:** https://youtube.com/shorts/m-hEek0_ETo
+- **Live app:** https://zomato-feature.vercel.app/
+
+---
+
 ## The Problem This Solves
 
 | Pain Point | Current Zomato Experience | This Feature |
